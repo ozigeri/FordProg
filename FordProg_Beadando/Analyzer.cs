@@ -233,7 +233,7 @@ namespace FordProg_Beadando
             {
                 if (steps.Count > 1000)
                 {
-                    message = "Túl sok lépés – az elemzőtábla valószínűleg ciklikus.";
+                    message = "Túl sok lépés.";
                     return false;
                 }
 
@@ -249,7 +249,7 @@ namespace FordProg_Beadando
 
                 if (cell == "")
                 {
-                    StepRow errorStep = CreateStep("(üres)", X, a);
+                    StepRow errorStep = CreateStep("üres", X, a);
                     errorStep.IsError = true;
                     steps.Add(errorStep);
                     message = "Szintaktikai hiba: a [" + X + ", " + a + "] cella üres (" + (index + 1) + ". pozíció).";
